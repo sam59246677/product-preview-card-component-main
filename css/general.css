@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--ff-base);
+  background-color: var(--clr-secondary);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;  /* fallback */
+  min-height: 100dvh; /* modern */
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+.attribution {
+  font-size: 1.1rem;
+  text-align: center;
+  margin-top: var(--space-lg);
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+}
